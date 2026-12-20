@@ -1,3 +1,8 @@
+# NOTICE
+This is a personal project. While I was involved in the architectural design of this project, it is true that large parts of the code are AI-generated (GPT) due to time constraints.
+
+I have taken effort into making sure that all sources are cited, all example images are under CC0 license, the developer guide is helpful/accurate, etc., but I cannot vouch that there aren't missing attributions, unknown errors, or even mistakes/misattributions. It is use at your own risk, with no promises/statements/gurantees of anything from me. If anyone sees this and discovers an error/something they think should be fixed or changed, let me know! While this is not a perfect project, or my ideal one, I did put effort into this and I do care. Thanks for reading!
+
 # MosaicGenerator
 
 Java 21 · 0.1.2 · Streamlined source edition
